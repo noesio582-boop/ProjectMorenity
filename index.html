@@ -639,7 +639,7 @@
         <input type="range" id="tempSlider" min="0.2" max="1.2" step="0.05" value="0.8" />
       </div>
       <div class="field">
-        <label>URL del servidor (Mac mini)</label>
+        <label>URL del servidor (MacOS)</label>
         <input type="text" id="apiUrlInput" placeholder="https://..." />
       </div>
       <div class="modal-actions" style="justify-content: space-between;">
@@ -655,7 +655,7 @@
   <div class="modal" id="pinModal">
     <form class="modal-card" id="pinForm">
       <h3>Acceso privado</h3>
-      <p class="modal-desc">Ingresa el PIN para conectarte con la Mac mini. Tus chats se guardan solo en este dispositivo.</p>
+      <p class="modal-desc">Ingresa el PIN para conectarte al servidor (MacOS). Tus chats se guardan solo en este dispositivo.</p>
       <div class="field">
         <label>PIN de acceso</label>
         <input type="password" id="pinInput" autocomplete="off" placeholder="Escribe el PIN..." />
@@ -1003,7 +1003,7 @@
           setStatus("offline", "Ollama desconectado");
         }
       } catch {
-        setStatus("offline", "Mac mini desconectada");
+        setStatus("offline", "servidor (MacOS) desconectado");
       }
     }
 
@@ -1033,7 +1033,7 @@
         el.pinError.textContent = "PIN incorrecto.";
         return false;
       } catch {
-        el.pinError.textContent = "No se pudo conectar con la Mac mini.";
+        el.pinError.textContent = "No se pudo conectar al servidor (MacOS).";
         return false;
       } finally {
         el.pinSubmitBtn.disabled = false;
