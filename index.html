@@ -7,8 +7,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Moreno" />
   <meta name="theme-color" content="#202c33" />
-  <link rel="manifest" href="./manifest.json" />
-  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="manifest" href="./manifest.json?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png?v=2" />
   <title>Moreno — ProjectMorenity</title>
   <style>
     :root {
@@ -105,6 +106,14 @@
       justify-content: center;
       flex-shrink: 0;
       user-select: none;
+      overflow: hidden;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .header-info {
@@ -584,7 +593,7 @@
   <div class="app-shell">
     <header class="chat-header">
       <button class="icon-btn" id="menuBtn" aria-label="Chats">☰</button>
-      <div class="avatar">M</div>
+      <div class="avatar"><img src="./icon-192.png?v=2" alt="Moreno" /></div>
       <div class="header-info">
         <div class="header-name">Moreno (3C)</div>
         <div class="header-status">
